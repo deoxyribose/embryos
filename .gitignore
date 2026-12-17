@@ -1,0 +1,9 @@
+# data (see DATA.md) and generated outputs
+testImages/
+data/
+results/
+models/
+# envs / caches
+.venv*/
+__pycache__/
+*.pyc

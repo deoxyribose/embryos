@@ -1,0 +1,10 @@
+# Render fitting / tracking env (render_fit/*.py except gomez_cpsam_init.py). Python 3.11.
+# Tested with jax/jaxlib 0.4.38 (+ jax-cuda12-plugin); numpy < 2 (jax 0.4.38 breaks on numpy 2).
+jax[cuda12]==0.4.38
+optax==0.2.4
+numpy==1.26.4
+scipy==1.14.1
+scikit-image==0.25.2
+matplotlib==3.9.2
+pillow==11.0.0
+tifffile==2025.3.30

@@ -1,0 +1,11 @@
+# Cellpose-SAM env (scripts/predict.py, embryo_ilp/*.py, render_fit/gomez_cpsam_init.py). Python 3.11.
+# Tested with cellpose 4.2.1.1 on torch 2.x + CUDA. Install torch for your CUDA first if needed.
+cellpose==4.2.1.1
+torch
+opencv-python-headless
+ortools==9.15.6755
+numpy
+scipy
+scikit-image
+matplotlib
+tifffile
